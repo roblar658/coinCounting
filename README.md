@@ -14,7 +14,7 @@ For å kjøre hele offline trenings-, validerings- og evalueringspipelinen på n
 python3 run_pipeline.py --samples path/to/sampleimages --data ./data
 ```
 
-## Image of typical scenario
+## Bilde av typisk scenario
 
 
 <img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/c38fb485-866e-45f3-aff5-addd5bd78422" />
