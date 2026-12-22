@@ -1,0 +1,123 @@
+{
+  "model_type": "multinomial_logistic_regression_ycbcr_chroma_v5",
+  "feature_names": [
+    "median_Cb",
+    "median_Cr",
+    "q25_Cr",
+    "median_Y"
+  ],
+  "classes": [
+    1,
+    5,
+    10
+  ],
+  "weights": [
+    [
+      0.181289,
+      0.182072,
+      0.112736,
+      -0.018725
+    ],
+    [
+      0.003473,
+      -0.285409,
+      -0.189526,
+      0.018339
+    ],
+    [
+      -0.184762,
+      0.103336,
+      0.07679,
+      0.000386
+    ]
+  ],
+  "bias": [
+    -55.915716,
+    66.886959,
+    -10.971243
+  ],
+  "best_C": 0.1,
+  "train_coin_accuracy": 1.0,
+  "val_coin_accuracy": 1.0,
+  "train_prototypes": {
+    "1": {
+      "count": 1458,
+      "mean": [
+        97.931,
+        158.708,
+        155.611,
+        192.201
+      ],
+      "std": [
+        0.585,
+        1.364,
+        1.654,
+        3.709
+      ]
+    },
+    "5": {
+      "count": 383,
+      "mean": [
+        80.012,
+        140.852,
+        138.792,
+        210.178
+      ],
+      "std": [
+        1.56,
+        1.084,
+        1.125,
+        2.893
+      ]
+    },
+    "10": {
+      "count": 376,
+      "mean": [
+        74.455,
+        153.642,
+        151.117,
+        198.644
+      ],
+      "std": [
+        1.13,
+        0.945,
+        1.126,
+        2.294
+      ]
+    }
+  },
+  "detector": {
+    "bg_thresh": 30,
+    "grad_thresh": 4.5,
+    "grad_cap": 22.0,
+    "n_angles": 48,
+    "ring_pairs": [
+      [
+        16.3,
+        18.3
+      ],
+      [
+        15.8,
+        18.1
+      ],
+      [
+        15.6,
+        17.6
+      ]
+    ],
+    "p1_min_mm": 0.28,
+    "p1_min_nv": 5,
+    "p1_min_center_dist": 4.5,
+    "p1_min_unclaimed_inner": 25,
+    "p2_min_blob_area": 30,
+    "p2_min_cov": 20,
+    "p2_min_mm": 0.22,
+    "p2_min_nv": 3,
+    "inner_radius": 14.8,
+    "fill_radius": 15.0,
+    "claim_radius": 18.8,
+    "rim_claim_radius": 17.4,
+    "inner_fg_fill_min": 0.985,
+    "p1_close_dist": 11.5
+  }
+}

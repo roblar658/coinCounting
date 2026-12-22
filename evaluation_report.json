@@ -1,0 +1,136 @@
+{
+  "version": "v5",
+  "sample_groups": [
+    {
+      "group": 1,
+      "pred": 109,
+      "ans": 109,
+      "diff": 0,
+      "pass": true,
+      "time_s": 3.305
+    },
+    {
+      "group": 2,
+      "pred": 101,
+      "ans": 101,
+      "diff": 0,
+      "pass": true,
+      "time_s": 3.325
+    },
+    {
+      "group": 3,
+      "pred": 196,
+      "ans": 196,
+      "diff": 0,
+      "pass": true,
+      "time_s": 6.027
+    },
+    {
+      "group": 4,
+      "pred": 515,
+      "ans": 515,
+      "diff": 0,
+      "pass": true,
+      "time_s": 3.226
+    },
+    {
+      "group": 5,
+      "pred": 578,
+      "ans": 578,
+      "diff": 0,
+      "pass": true,
+      "time_s": 3.672
+    },
+    {
+      "group": 6,
+      "pred": 1015,
+      "ans": 1015,
+      "diff": 0,
+      "pass": true,
+      "time_s": 6.042
+    }
+  ],
+  "sample_exact_match": "6/6",
+  "unseen_clean_overlap_benchmark": {
+    "v4_summary": {
+      "exact": "4/6",
+      "fp": 1,
+      "fn": 2,
+      "miscls": 0
+    },
+    "v5_summary": {
+      "exact": "5/6",
+      "fp": 1,
+      "fn": 1,
+      "miscls": 0
+    },
+    "v5_scenes": [
+      {
+        "scene": "G3#0",
+        "n": 162,
+        "Q": 80,
+        "pred": 162,
+        "true": 162,
+        "exact": true,
+        "fp": 0,
+        "fn": 0,
+        "miscls": 0
+      },
+      {
+        "scene": "G3#1",
+        "n": 177,
+        "Q": 80,
+        "pred": 177,
+        "true": 177,
+        "exact": false,
+        "fp": 1,
+        "fn": 1,
+        "miscls": 0
+      },
+      {
+        "scene": "G6#2",
+        "n": 150,
+        "Q": 95,
+        "pred": 759,
+        "true": 759,
+        "exact": true,
+        "fp": 0,
+        "fn": 0,
+        "miscls": 0
+      },
+      {
+        "scene": "G6#3",
+        "n": 167,
+        "Q": 75,
+        "pred": 818,
+        "true": 818,
+        "exact": true,
+        "fp": 0,
+        "fn": 0,
+        "miscls": 0
+      },
+      {
+        "scene": "G6#4",
+        "n": 150,
+        "Q": 75,
+        "pred": 781,
+        "true": 781,
+        "exact": true,
+        "fp": 0,
+        "fn": 0,
+        "miscls": 0
+      },
+      {
+        "scene": "G6#5",
+        "n": 155,
+        "Q": 85,
+        "pred": 795,
+        "true": 795,
+        "exact": true,
+        "fp": 0,
+        "fn": 0,
+        "miscls": 0
+      }
+    ]
+  }
+}

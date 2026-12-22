@@ -1,0 +1,6 @@
+# solution.py uses ONLY the Python 3 standard library (zero external dependencies).
+# These packages are only needed for offline training/evaluation (run_pipeline.py).
+numpy>=1.24
+scipy>=1.10
+Pillow>=10.0
+scikit-learn>=1.3
